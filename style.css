@@ -1,0 +1,19 @@
+.stApp {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+.traffic-light-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+.light {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #334155;
+}
